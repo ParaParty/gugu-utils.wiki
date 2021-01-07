@@ -35,6 +35,7 @@
       "type": "gugu-utils:aura",
       "io-type": "input",
       "aura": 300,
+      "force": true,  //可选，当添加此参数时及时区块灵气消耗完仍然会继续抽
       "time": 200  
     },
     //余烬输入
