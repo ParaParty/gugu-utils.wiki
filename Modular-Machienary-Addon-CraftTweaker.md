@@ -2,6 +2,7 @@
 
 更多详细内容请查看 [ModularMachinery Wiki# ](https://github.com/HellFirePvP/ModularMachinery/wiki/12.-Crafttweaker-Recipe-definitions-%5BAdvanced%5D) 和 [CraftTweaker 中文文档](https://docs.blamejared.com/1.12/zh/Mods/ModularMachinery/ModularMachinery/)  ~~谁说中文的~~
 
+各个参数的意义可以看Json版的wiki
 
     // mana
     addManaInput(int mana)
