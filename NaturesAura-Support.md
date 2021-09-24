@@ -28,13 +28,13 @@
 
   ```json
   {
-    "type": "aspect",
+    "type": "aura",
     "io-type": "input",
     "aura": 3000,
     "time": 50,
   },  
   {
-    "type": "aspect",
+    "type": "aura",
     "io-type": "input",
     "aura": 1000,
     "force": true,
