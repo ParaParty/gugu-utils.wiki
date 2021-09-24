@@ -4,8 +4,8 @@
 
 *文档更新中，以前版本的功能看这里*
 
-[Zenscript格式]: Modular-Machienary-Addon-CraftTweaker.md
-[JSON格式]:Modular-Machienary-Addon-JSON.md
+[Zenscript格式](#Modular-Machienary-Addon-CraftTweaker)
+[JSON格式](#Modular-Machienary-Addon-JSON)
 
 ### 注意事项
 
@@ -23,7 +23,7 @@ PerTick输入会在合成阶段每tick均检测消耗并会在合成失败的时
 
 ### 支持的模组列表（WIP）
 
-- [Thaumcraft 支持]: Thaumcraft-Support.md
-- [PneumaticCraft 支持]: PneumaticCraft-Support.md
+- [Thaumcraft 支持](#Thaumcraft-Support)
+- [PneumaticCraft 支持](#PneumaticCraft-Support)
 - 
 
