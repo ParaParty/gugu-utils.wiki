@@ -15,14 +15,12 @@
   JSON
   
   ```json
-  [...]
   {
     "type": "aspect",
     "io-type": "input",
     "aspect": "ignis",
     "amount": 40
   }
-  [...]
   ```
   
   Crafttweaker 函数定义
@@ -36,7 +34,6 @@
   ```kotlin
   val reci = RecipeBuilder.newBuilder(...);
   reci.addAspcetInput(40, "ignis");
-  ...
   reci.build();
   ```
 

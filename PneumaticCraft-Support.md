@@ -17,7 +17,6 @@
   JSON
 
   ```json
-  [...]
   {
     "type": "compressed_air",
     "io-type": "input",
@@ -25,7 +24,6 @@
     "pressure": 8,
     "time": 1000
   }
-  [...]
   {
     "type": "compressed_air_pertick",
     "io-type": "input",
@@ -33,24 +31,21 @@
     "pressure": 4,
     "time": 1000
   }
-  [...]
   {
     "type": "compressed_air",
     "io-type": "output",
     "air": 64000,
   }
-  [...]
   {
     "type": "compressed_air_pertick",
     "io-type": "output",
     "air": 200,
     "time": 400
   }
-  [...]
   ```
-
+  
   Crafttweaker 函数定义
-
+  
   ```java
   @ZenMethod
   public static RecipePrimer addCompressedAirInput(RecipePrimer primer, float pressure, int air);
@@ -61,16 +56,15 @@
   @ZenMethod
   public static RecipePrimer addCompressedAirPerTickOutput(RecipePrimer primer, float pressure, int air);
   ```
-
+  
   ZenScript
-
+  
   ```kotlin
   val reci = RecipeBuilder.newBuilder(...);
   reci.addCompressedAirInput(8, 12000);
   reci.addCompressedAirPerTickInput(4, 10);
   reci.addCompressedAirOutput(0, 64000);
   reci.addCompressedAirPerTickOutput(0, 200);
-  ...
   reci.build();
   ```
 
