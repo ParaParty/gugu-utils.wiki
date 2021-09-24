@@ -1,4 +1,4 @@
-# Thaumcraft 支持
+# PneumaticCraft 支持
 
 ### 压缩空气输入/输出阀门
 
