@@ -59,7 +59,7 @@
   
   ZenScript
   
-  ```kotlin
+  ```zenscript
   val reci = RecipeBuilder.newBuilder(...);
   reci.addCompressedAirInput(8, 12000);
   reci.addCompressedAirPerTickInput(4, 10);

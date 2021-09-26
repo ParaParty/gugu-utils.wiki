@@ -31,7 +31,7 @@
   ```
   ZenScript
   
-  ```kotlin
+  ```zenscript
   val reci = RecipeBuilder.newBuilder(...);
   reci.addAspcetInput(40, "ignis");
   reci.build();

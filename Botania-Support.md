@@ -70,7 +70,7 @@
   
   ZenScript
   
-  ```kotlin
+  ```zenscript
   val reci = RecipeBuilder.newBuilder(...);
   reci.addManaInput(10000);
   reci.addManaOutput(10000);

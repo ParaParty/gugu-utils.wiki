@@ -51,7 +51,7 @@
 
   ZenScript
 
-  ```kotlin
+  ```zenscript
   val reci = RecipeBuilder.newBuilder(...);
   reci.addAuraInput(3000);
   reci.addAuraInput(1000, true);

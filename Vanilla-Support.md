@@ -64,26 +64,23 @@
   JSON
 
   ```json
-  //天气
   {
     "type": "gugu-utils:environment",
     "io-type": "input",
     "subType": "weather",
     "weather": "snowing"
   },
-  //月相
   {
     "type": "gugu-utils:environment",
     "io-type": "input",
     "subType": "moonphase",
-    "moonphases": [   // 0-7对应mc的8个月相
+    "moonphases": [
       1,
       3,
       5,
       6
     ]
   },
-  //维度
   {
     "type": "gugu-utils:environment",
     "io-type": "input",
@@ -92,38 +89,35 @@
       0
     ]
   },
-  //生物群系
   {
     "type": "gugu-utils:environment",
     "io-type": "input",
     "subType": "biome",
-    //"biomeType": "icy",   //此处的设置会覆盖下面的设置，可以填写4种生物群系标签 dessert icy warm cool
+    "biomeType": "icy",
     "biomes": [
-      "minecraft:extreme_hills",   //生物群系id
+      "minecraft:extreme_hills",
       "minecraft:plains"           
     ]
   },
-  //海拔
   {
     "type": "gugu-utils:environment",
     "io-type": "input",
     "subType": "altitude",
-    "begin": 100,          //海拔
+    "begin": 100,
     "end": 256
   },
-  //时间
   {
     "type": "gugu-utils:environment",
     "io-type": "input",
     "subType": "time",
-    "begin": 10000,          //这里是只1天内的时间
+    "begin": 10000,
     "end": 22000
   },
   ```
 
   Crafttweaker 函数定义
 
-  ```
+  ```java
   @ZenMethod
   public static RecipePrimer setBiome(RecipePrimer primer, IBiome[] biomes);
   @ZenMethod

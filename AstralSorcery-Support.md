@@ -59,7 +59,7 @@
   
   ZenScript
   
-  ```kotlin
+  ```zenscript
   val reci = RecipeBuilder.newBuilder(...);
   reci.addStarlightInput(800);
   reci.addStarlightInput(10000, "astralsorcery.constellation.evorsio");
