@@ -28,4 +28,8 @@ PerTick输入会在合成阶段每tick均检测消耗并会在合成失败的时
 - [Botania 支持](https://github.com/ParaParty/gugu-utils/wiki/Botania-Support)
 - [Nature's Aura 支持](https://github.com/ParaParty/gugu-utils/wiki/NaturesAura-Support)
 - [Astral Sorcery 支持](https://github.com/ParaParty/gugu-utils/wiki/AstralSorcery-Support)
+- [Embers 支持](https://github.com/ParaParty/gugu-utils/wiki/Embers-Support)
 - [原版的一些增强](https://github.com/ParaParty/gugu-utils/wiki/Vanilla-Support)
+
+
+
