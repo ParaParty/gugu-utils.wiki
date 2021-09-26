@@ -19,7 +19,7 @@ PerTick输入会在合成阶段每tick均检测消耗并会在合成失败的时
 
 而使用ZenScript格式不需要指定此字段因为已经在代码内计算过了
 
-
+同时，模组对模块化机械设定添加了一些参数 请参阅 [模块化机械改进](https://github.com/ParaParty/gugu-utils/wiki/ModularMachinery-Support)
 
 ### 支持的模组列表（WIP）
 
@@ -27,3 +27,5 @@ PerTick输入会在合成阶段每tick均检测消耗并会在合成失败的时
 - [PneumaticCraft 支持](https://github.com/ParaParty/gugu-utils/wiki/PneumaticCraft-Support)
 - [Botania 支持](https://github.com/ParaParty/gugu-utils/wiki/Botania-Support)
 - [Nature's Aura 支持](https://github.com/ParaParty/gugu-utils/wiki/NaturesAura-Support)
+- [Astral Sorcery 支持](https://github.com/ParaParty/gugu-utils/wiki/AstralSorcery-Support)
+- [原版的一些增强](https://github.com/ParaParty/gugu-utils/wiki/Vanilla-Support)
