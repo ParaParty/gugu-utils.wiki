@@ -1,17 +1,10 @@
 # 欢迎查看 GuGu Utils 的Wiki
 
-### 旧版文档
-
-*文档更新中，以前版本的功能看这里*
-
-[Zenscript格式](https://github.com/ParaParty/gugu-utils/wiki/Modular-Machienary-Addon-CraftTweaker)
-[JSON格式](https://github.com/ParaParty/gugu-utils/wiki/Modular-Machienary-Addon-JSON)
-
 ### 注意事项
 
 部分输入/输出支持两种模式：PerTick和普通输入
 
-PerTick输入会在合成阶段每tick均检测消耗并会在合成失败的时候进度归0 *这是模块化机械原版的特性*
+PerTick输入会在合成阶段每tick均检测消耗并 ~~会在合成失败的时候进度归0 *这是模块化机械原版的特性*~~ 新版本已经可以配置此项
 
 因为部分实现的原因，本mod里面所有消耗材料的PerTick输入输出在JSON格式下均需要额外指定time字段
 
